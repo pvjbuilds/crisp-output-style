@@ -14,7 +14,7 @@ that changes how Claude writes its replies, not how it codes. It is for people w
 read every reply before acting and want the answer, the state and the next move on
 screen at once, without walls of text or a marker on every line.
 
-**New in v1.0.0 (8 Dec 2026):** first release, installable as a Claude Code plugin.
+**New in v1.1.0 (8 Dec 2026):** when an ask has three or more parts, shifts scope or reads two ways, the reply restates the goal ("Reading this as: …") right after its first line.
 
 | Letter | Rule |
 |---|---|

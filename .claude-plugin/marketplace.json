@@ -10,7 +10,7 @@
       "homepage": "https://github.com/pvjbuilds/crisp-output-style",
       "license": "MIT",
       "keywords": ["output-style", "readability", "concise", "answer-first", "claude-code"],
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }
