@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="700" viewBox="0 0 1280 700" role="img" aria-label="Before and after. Left: a typical AI reply, a dense wall of text with the answer buried in the middle and an arrow on every line. Right: the same reply in CRISP: the answer on the first line, three numbered steps, a decision table with a Reply column, and a closing line naming the next step and its time.">
+  <style>
+    text { font-family: Inter, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .h { font-size: 15px; font-weight: 700; letter-spacing: 2px; }
+    .t { font-size: 19px; fill: #1E2B3D; }
+    .b { font-size: 21px; font-weight: 700; fill: #0F1B2D; }
+    .m { font-family: 'SF Mono', Menlo, Consolas, monospace; font-size: 17px; fill: #0F1B2D; }
+    .s { font-size: 17px; fill: #4A5A70; }
+    .th { font-size: 16px; font-weight: 700; fill: #4A5A70; }
+  </style>
+  <rect width="1280" height="700" rx="20" fill="#EEF2F7"/>
+
+  <!-- BEFORE -->
+  <rect x="40" y="40" width="580" height="620" rx="16" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1.5"/>
+  <text x="72" y="84" class="h" fill="#B4462F">TYPICAL REPLY</text>
+  <g fill="#D5DCE6">
+    <rect x="72" y="112" width="500" height="12" rx="6"/><rect x="72" y="138" width="470" height="12" rx="6"/>
+    <rect x="72" y="164" width="510" height="12" rx="6"/><rect x="72" y="190" width="430" height="12" rx="6"/>
+    <rect x="72" y="230" width="490" height="12" rx="6"/><rect x="72" y="256" width="505" height="12" rx="6"/>
+    <rect x="72" y="282" width="180" height="12" rx="6"/><rect x="392" y="282" width="180" height="12" rx="6"/>
+    <rect x="72" y="308" width="470" height="12" rx="6"/><rect x="72" y="348" width="500" height="12" rx="6"/>
+    <rect x="72" y="374" width="460" height="12" rx="6"/><rect x="72" y="400" width="515" height="12" rx="6"/>
+    <rect x="72" y="440" width="480" height="12" rx="6"/><rect x="72" y="466" width="500" height="12" rx="6"/>
+    <rect x="72" y="492" width="380" height="12" rx="6"/><rect x="72" y="532" width="505" height="12" rx="6"/>
+    <rect x="72" y="558" width="440" height="12" rx="6"/>
+  </g>
+  <rect x="258" y="278" width="128" height="20" rx="5" fill="#FBE3DC"/>
+  <text x="264" y="294" font-size="14" font-weight="700" fill="#B4462F">the answer</text>
+  <g font-size="18" font-weight="700" fill="#B4462F">
+    <text x="50" y="124">→</text><text x="50" y="242">→</text><text x="50" y="360">→</text><text x="50" y="452">→</text><text x="50" y="544">→</text>
+  </g>
+  <text x="72" y="622" class="s">Answer buried mid-way. Every line looks the same.</text>
+
+  <!-- AFTER -->
+  <rect x="660" y="40" width="580" height="620" rx="16" fill="#FFFFFF" stroke="#0E9F6E" stroke-width="2"/>
+  <text x="692" y="84" class="h" fill="#0E9F6E">CRISP REPLY</text>
+  <rect x="680" y="104" width="4" height="58" rx="2" fill="#0E9F6E"/>
+  <text x="696" y="126" class="b">Yes: one ALTER is enough.</text>
+  <text x="696" y="152" class="t">No table rewrite on Postgres 11+, even at 2M rows.</text>
+
+  <text x="692" y="204" class="t">1.  Set <tspan class="m">lock_timeout = '3s'</tspan></text>
+  <text x="692" y="236" class="t">2.  Run the <tspan class="m">ALTER TABLE … ADD COLUMN</tspan></text>
+  <text x="692" y="268" class="t">3.  On timeout, retry. About 5 min in all.</text>
+
+  <rect x="692" y="300" width="516" height="40" rx="8" fill="#E6F7F0"/>
+  <text x="708" y="326" class="th">OPTION</text><text x="890" y="326" class="th">FITS WHEN</text><text x="1092" y="326" class="th">REPLY</text>
+  <line x1="692" y1="380" x2="1208" y2="380" stroke="#E3E8EF"/>
+  <text x="708" y="368" class="t">One ALTER</text><text x="890" y="368" class="t">constant default</text><text x="1092" y="368" class="m">reply 1</text>
+  <text x="708" y="412" class="t">Backfill</text><text x="890" y="412" class="t">volatile default</text><text x="1092" y="412" class="m">reply 2</text>
+  <line x1="692" y1="424" x2="1208" y2="424" stroke="#E3E8EF"/>
+
+  <text x="692" y="476" class="t"><tspan font-weight="700">Worth knowing:</tspan> <tspan class="m">now()</tspan> gives every row</text>
+  <text x="692" y="502" class="t">the same timestamp, the moment of the ALTER.</text>
+
+  <line x1="692" y1="544" x2="1208" y2="544" stroke="#E3E8EF"/>
+  <text x="692" y="580" class="b" font-size="19">Next: send your default expression, I write the SQL.</text>
+  <text x="692" y="622" class="s">Answer first. Steps numbered. Decision in a table.</text>
+</svg>

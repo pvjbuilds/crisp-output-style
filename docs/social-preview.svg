@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <style>text{font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+  <rect width="1280" height="640" fill="#0D1117"/>
+  <circle cx="1130" cy="110" r="260" fill="#3DDC97" opacity="0.07"/>
+  <text x="80" y="120" font-size="24" font-weight="600" letter-spacing="4" fill="#3DDC97">CLAUDE CODE OUTPUT STYLE</text>
+  <text x="72" y="290" font-size="190" font-weight="800" letter-spacing="6" fill="#E9EEF5">CRISP</text>
+  <text x="80" y="370" font-size="40" font-weight="600" fill="#E9EEF5">Replies you can act on after one read.</text>
+  <g font-size="26" fill="#9AA7B8">
+    <text x="80" y="470"><tspan fill="#3DDC97" font-weight="800">C</tspan>onclusion first  ·  <tspan fill="#3DDC97" font-weight="800">R</tspan>estate state  ·  <tspan fill="#3DDC97" font-weight="800">I</tspan>temise steps</text>
+    <text x="80" y="512"><tspan fill="#3DDC97" font-weight="800">S</tspan>pecific numbers  ·  <tspan fill="#3DDC97" font-weight="800">P</tspan>ark tangents</text>
+  </g>
+  <text x="80" y="590" font-size="22" fill="#5C6B7E">github.com/pvjbuilds/crisp-output-style</text>
+</svg>

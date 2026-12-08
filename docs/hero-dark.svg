@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="CRISP: Conclusion first, Restate state, Itemise steps, Specific numbers, Park tangents. A Claude Code output style for replies you can act on after one read.">
+<rect width="1280" height="420" rx="20" fill="#0D1117"/>
+<text x="64" y="92" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3" fill="#3DDC97">CLAUDE CODE OUTPUT STYLE</text>
+<text x="64" y="140" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#E9EEF5">Replies you can act on after one read.</text>
+<rect x="64" y="190" width="216" height="170" rx="16" fill="#161B22" stroke="#2A3441" stroke-width="1.5"/>
+<rect x="64" y="190" width="216" height="6" rx="3" fill="#3DDC97"/>
+<text x="88" y="282" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#3DDC97">C</text>
+<text x="88" y="318" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E9EEF5">Conclusion</text>
+<text x="88" y="344" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#9AA7B8">first</text>
+<rect x="302" y="190" width="216" height="170" rx="16" fill="#161B22" stroke="#2A3441" stroke-width="1.5"/>
+<rect x="302" y="190" width="216" height="6" rx="3" fill="#3DDC97"/>
+<text x="326" y="282" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#3DDC97">R</text>
+<text x="326" y="318" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E9EEF5">Restate</text>
+<text x="326" y="344" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#9AA7B8">state</text>
+<rect x="540" y="190" width="216" height="170" rx="16" fill="#161B22" stroke="#2A3441" stroke-width="1.5"/>
+<rect x="540" y="190" width="216" height="6" rx="3" fill="#3DDC97"/>
+<text x="564" y="282" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#3DDC97">I</text>
+<text x="564" y="318" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E9EEF5">Itemise</text>
+<text x="564" y="344" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#9AA7B8">steps</text>
+<rect x="778" y="190" width="216" height="170" rx="16" fill="#161B22" stroke="#2A3441" stroke-width="1.5"/>
+<rect x="778" y="190" width="216" height="6" rx="3" fill="#3DDC97"/>
+<text x="802" y="282" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#3DDC97">S</text>
+<text x="802" y="318" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E9EEF5">Specific</text>
+<text x="802" y="344" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#9AA7B8">numbers</text>
+<rect x="1016" y="190" width="216" height="170" rx="16" fill="#161B22" stroke="#2A3441" stroke-width="1.5"/>
+<rect x="1016" y="190" width="216" height="6" rx="3" fill="#3DDC97"/>
+<text x="1040" y="282" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#3DDC97">P</text>
+<text x="1040" y="318" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#E9EEF5">Park</text>
+<text x="1040" y="344" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#9AA7B8">tangents</text>
+</svg>

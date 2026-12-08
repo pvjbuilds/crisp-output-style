@@ -1,0 +1,7 @@
+# CRISP output style
+
+> CRISP is a Claude Code output style (also a Claude Code plugin) that makes replies usable after one read: Conclusion first, Restate state, Itemise steps, Specific numbers, Park tangents. MIT licensed.
+
+- [The style file](https://raw.githubusercontent.com/pvjbuilds/crisp-output-style/main/output-styles/crisp.md): copy to ~/.claude/output-styles/crisp.md, then select CRISP under Output style.
+- [README](https://github.com/pvjbuilds/crisp-output-style#readme): install as a plugin with `/plugin marketplace add pvjbuilds/crisp-output-style` then `/plugin install crisp@crisp-output-style`.
+- [Agent notes](https://github.com/pvjbuilds/crisp-output-style/blob/main/AGENTS.md): install without changing the user's settings.

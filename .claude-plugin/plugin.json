@@ -1,0 +1,10 @@
+{
+  "name": "crisp",
+  "version": "1.0.0",
+  "description": "CRISP output style for Claude Code: replies you can act on after one read. Conclusion first, restate state, itemise steps, specific numbers, park tangents.",
+  "author": { "name": "pvjbuilds", "url": "https://github.com/pvjbuilds" },
+  "homepage": "https://github.com/pvjbuilds/crisp-output-style",
+  "repository": "https://github.com/pvjbuilds/crisp-output-style",
+  "license": "MIT",
+  "keywords": ["output-style", "readability", "concise", "answer-first", "status-updates", "claude-code"]
+}
